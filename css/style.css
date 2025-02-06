@@ -1,0 +1,240 @@
+:root {
+    --win2k-bg: #008080; /* Teal Background */
+    --win2k-window-bg: #FFFFFF; /* White Window Background */
+    --win2k-titlebar-active-start: #003366; /* Dark Blue Title Bar */
+    --win2k-titlebar-active-end: #0066CC; /* Light Blue Title Bar */
+    --win2k-titlebar-inactive: #A0A0A0; /* Gray Inactive Title Bar */
+    --win2k-menu-bg: #F0F0F0; /* Light Gray Menu */
+    --win2k-scrollbar: #C8D0D4; /* Grayish-Blue Scroll Bar */
+    --win2k-button-face: #D4D0C8; /* Beige-Gray Button Face */
+    --win2k-button-highlight: #FFFFFF; /* White Button Edge */
+    --win2k-button-shadow: #808080; /* Medium Gray Button Shadow */
+    --win2k-text: #000000; /* Black Text */
+    --win2k-cmd-bg: #000000; /* black Background */
+    --win2k-cmd-text: #ffffff; /* Text Color */
+}
+body{
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+}
+/* Backgrounds */
+.w2k-bg-desktop {
+    background-color: var(--win2k-bg);/* Teal Desktop Background */
+}
+
+.w2k-bg-window {
+    background-color: var(--win2k-window-bg); /* White Window Background */
+}
+
+.w2k-bg-menu {
+    background-color: var(--win2k-menu-bg); /* Light Gray Menu Background */
+}
+
+.wrapper{
+    padding-top: 15px;;
+    display: flex; 
+    flex-direction: column;
+    align-items: center;
+    height: 100vh;
+    
+}
+.console-window{
+    display: flex;
+    flex-direction: column;
+    width:70%;
+    height:300px;
+    
+}
+.command-window{
+    background-color: var(--win2k-cmd-bg);
+    height:100%;
+    text-align: left;
+    font-family: consolas;
+    color: var(--win2k-cmd-text);
+    padding:2px;
+
+
+}
+
+/* Title Bars */
+.w2k-titlebar {
+    display:flex;
+    flex-direction: row;
+    justify-content: space-between;
+    background: linear-gradient(to right, #003366, #0066CC); /* Active Window Gradient */
+    color: #FFFFFF; /* White Text */
+    font-weight: bold;
+    padding: 5px 10px;
+}
+.window-options{
+    display: flex;
+    flex-direction: row-reverse;
+}
+.sm_box{
+    color:var(--win2k-text);
+    width: 1em;
+    text-align: center;
+    border: 2px inset var(--win2k-button-shadow);
+    background: var(--win2k-button-face);
+    padding: 2px;
+    font-weight: bold;
+}
+/* Borders & 3D Elements */
+
+.w2k-border {
+    border: 2px solid #808080; /* Medium Gray */
+}
+
+.w2k-border-active {
+    border: 2px solid #003366; /* Dark Blue Active Window Border */
+}
+
+.w2k-titlebar-inactive {
+    background-color: #A0A0A0; /* Light Gray Inactive Title Bar */
+    color: #000000; /* Black Text */
+}
+
+/* Buttons */
+.w2k-button {
+    background-color: #D4D0C8; /* Light Beige-Gray */
+    border: 2px solid #808080; /* Gray */
+    color: #000000; /* Black */
+    padding: 5px 10px;
+    box-shadow: 1px 1px 0px #FFFFFF inset, -1px -1px 0px #808080 inset;
+}
+
+.w2k-button:hover {
+    background-color: #C8C8C8; /* Slightly Darker on Hover */
+}
+
+/* Scrollbars */
+.w2k-scrollbar {
+    background-color: #C8D0D4; /* Grayish-Blue */
+    width: 12px;
+}
+
+.w2k-scrollbar-thumb {
+    background-color: #808080; /* Medium Gray */
+}
+
+/* Text */
+.w2k-text {
+    font-family: "Tahoma", "Microsoft Sans Serif", sans-serif;
+    color: #000000; /* Black */
+}
+
+/* Links */
+.w2k-link {
+    color: #0000FF; /* Standard Blue Link */
+    text-decoration: underline;
+}
+
+.w2k-link:hover {
+    color: #FF0000; /* Red Hover Effect */
+}
+
+/* Panels & Containers */
+.w2k-panel {
+    background-color: #D4D0C8; /* 3D Object Color */
+    border: 2px solid #808080;
+    padding: 10px;
+}
+
+/* Input Fields */
+.w2k-input {
+    background-color: #FFFFFF; /* White */
+    border: 2px solid #808080;
+    padding: 5px;
+    font-family: "Tahoma", sans-serif;
+    color: #000000;
+}
+
+.w2k-input:focus {
+    border-color: #003366; /* Dark Blue Focus */
+}
+/* Scrollbar Styling */
+body::-webkit-scrollbar {
+    width: 16px;
+}
+
+body::-webkit-scrollbar-track {
+    background: var(--win2k-button-face);
+    border: 1px solid var(--win2k-button-shadow);
+}
+
+body::-webkit-scrollbar-thumb {
+    background: var(--win2k-scrollbar);
+    border: 2px solid var(--win2k-button-shadow);
+}
+
+body::-webkit-scrollbar-thumb:hover {
+    background: var(--win2k-titlebar-active-start);
+}
+
+body::-webkit-scrollbar-thumb:active {
+    background: var(--win2k-titlebar-active-end);
+}
+.win2k-taskbar{
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 40px;
+    background: var(--win2k-button-face);
+    border-top: 2px solid var(--win2k-button-shadow);
+    display: flex;
+    align-items: center;
+    padding: 5px;
+
+    
+}
+.win2k-start-button {
+    background: var(--win2k-button-face);
+    border: 2px solid var(--win2k-button-shadow);
+    padding: 5px 15px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    margin-right: 10px;
+}
+
+.win2k-start-button:hover {
+    background: var(--win2k-menu-bg);
+}
+
+.win2k-start-button:active {
+    border: 2px inset var(--win2k-button-shadow);
+}
+
+/* Taskbar Buttons (Open Windows) */
+.win2k-taskbar-button {
+    background: var(--win2k-button-face);
+    border: 2px solid var(--win2k-button-shadow);
+    padding: 5px 10px;
+    margin-right: 5px;
+    cursor: pointer;
+    min-width: 120px;
+    text-align: left;
+}
+
+.win2k-taskbar-button:hover {
+    background: var(--win2k-menu-bg);
+}
+
+.win2k-taskbar-button:active {
+    border: 2px inset var(--win2k-button-shadow);
+}
+
+/* Taskbar Clock */
+.win2k-clock {
+    margin-left: auto;
+    background: var(--win2k-button-face);
+    padding: 5px 10px;
+    border: 2px solid var(--win2k-button-shadow);
+    font-weight: bold;
+    min-width: 60px;
+    text-align: center;
+}
+
