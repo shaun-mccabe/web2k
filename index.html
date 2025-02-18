@@ -9,7 +9,7 @@
 
 </head>
 <body>
-    <div class="wrapper w2k-bg-desktop">
+    <div class="wrapper w2k-bg-desktop" id="windowManager">
         <div class="console-window w2k-border" id="console">
             <div class="w2k-titlebar" id="console-Title"><div class="title">Command Prompt</div>
             <div class="window-options">
@@ -21,8 +21,8 @@
            
         </div>
         <div class="win2k-taskbar">
-            <div class="win2k-start-button">Start</div>
-            <div class="win2k-taskbar-button">My Computer</div>
+            <div class="win2k-start-button"><img class="sm_logo" src="/img/1_g1F32bKwsC3GeqC5e25hDg.svg">Start</div>
+            <div class="win2k-taskbar-button" id="myComputer">My Computer</div>
             <div class="win2k-taskbar-button">Explorer</div>
             <div class="win2k-taskbar-button">Settings</div>
             <div class="win2k-clock" id="taskbar-clock">00:00</div>
@@ -41,6 +41,8 @@
 <section class='scripts'>
     <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
     <script src="./js/windows.js"></script>
+    <script src="./js/class-windows.js"></script>
+    <script src="./js/ClickHandlers.js"></script>
     <script src="./js/preloader.js"></script>
 </section>
 </body>
