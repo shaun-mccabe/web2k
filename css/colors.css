@@ -1,0 +1,15 @@
+:root {
+    --win2k-bg: #008080; /* Teal Background */
+    --win2k-window-bg: #FFFFFF; /* White Window Background */
+    --win2k-titlebar-active-start: #003366; /* Dark Blue Title Bar */
+    --win2k-titlebar-active-end: #0066CC; /* Light Blue Title Bar */
+    --win2k-titlebar-inactive: #A0A0A0; /* Gray Inactive Title Bar */
+    --win2k-menu-bg: #F0F0F0; /* Light Gray Menu */
+    --win2k-scrollbar: #C8D0D4; /* Grayish-Blue Scroll Bar */
+    --win2k-button-face: #D4D0C8; /* Beige-Gray Button Face */
+    --win2k-button-highlight: #FFFFFF; /* White Button Edge */
+    --win2k-button-shadow: #808080; /* Medium Gray Button Shadow */
+    --win2k-text: #000000; /* Black Text */
+    --win2k-cmd-bg: #000000; /* black Background */
+    --win2k-cmd-text: #ffffff; /* Text Color */
+}

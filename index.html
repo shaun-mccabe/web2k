@@ -20,13 +20,31 @@
             <div class="command-window">Press any key to continue...</div>
            
         </div>
-        <div class="win2k-taskbar">
-            <div class="win2k-start-button"><img class="sm_logo" src="/img/1_g1F32bKwsC3GeqC5e25hDg.svg">Start</div>
-            <div class="win2k-taskbar-button" id="myComputer">My Computer</div>
-            <div class="win2k-taskbar-button">Explorer</div>
-            <div class="win2k-taskbar-button">Settings</div>
-            <div class="win2k-clock" id="taskbar-clock">00:00</div>
+        
+    </div>
+    <div class="win2k-taskbar">
+        <div class="win2k-start-button" id="start"><img class="sm_logo" src="/img/1_g1F32bKwsC3GeqC5e25hDg.svg">Start
         </div>
+        <div class="start-menu w2k-text win2k-menu start-hidden" id="main-start-menu"><div class="sidebar"> Windows 2000 Professional</div>
+        <div>
+            <ul class="list-style-none menu-list ">
+                <li class="link">Shutdown</li>
+                <li class="link">Account</li>
+                <li><hr></li>
+                <li class="link">Run</li>
+                <li class="link">Help</li>
+                <li class="link">Search</li>
+                <li class="link">Programs ></li>
+                <li><hr></li>
+            </ul>
+
+        </div>
+            
+        </div>
+        <div class="win2k-taskbar-button" id="myComputer">My Computer</div>
+        <div class="win2k-taskbar-button">Explorer</div>
+        <div class="win2k-taskbar-button">Settings</div>
+        <div class="win2k-clock" id="taskbar-clock">00:00</div>
     </div>
     <!-- <div class="w2k-bg-desktop" style="height: 100vh;">
         <div class="w2k-border w2k-bg-window" style="width: 400px; margin: 50px auto; padding: 20px;">
@@ -40,7 +58,6 @@
     
 <section class='scripts'>
     <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
-    <script src="./js/windows.js"></script>
     <script src="./js/class-windows.js"></script>
     <script src="./js/ClickHandlers.js"></script>
     <script src="./js/preloader.js"></script>

@@ -1,0 +1,50 @@
+/* Title Bars */
+.w2k-titlebar {
+    display:flex;
+    flex-direction: row;
+    justify-content: space-between;
+    background: linear-gradient(to right, #003366, #0066CC); /* Active Window Gradient */
+    color: #FFFFFF; /* White Text */
+    font-weight: bold;
+    padding: 5px 10px;
+}
+.window-options{
+    display: flex;
+    flex-direction: row-reverse;
+}
+.sm_box{
+    color:var(--win2k-text);
+    width: 1em;
+    text-align: center;
+    border: 2px inset var(--win2k-button-shadow);
+    background: var(--win2k-button-face);
+    padding: 2px;
+    font-weight: bold;
+}
+
+/* Borders & 3D Elements */
+
+.w2k-border {
+    border: 2px solid #808080; /* Medium Gray */
+}
+
+
+/* Scrollbars */
+.w2k-scrollbar {
+    background-color: #C8D0D4; /* Grayish-Blue */
+    width: 12px;
+}
+
+.w2k-scrollbar-thumb {
+    background-color: #808080; /* Medium Gray */
+}
+
+.window-contents{
+    height:100%;
+    background-color: var(--win2k-window-bg);
+    text-align: left;
+    font-family: consolas;
+    color: var(--win2k-cmd-text);
+    padding:2px;
+}
+

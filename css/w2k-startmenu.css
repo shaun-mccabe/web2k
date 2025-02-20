@@ -1,0 +1,52 @@
+.start-menu{
+    left:0px;
+    position: absolute;
+    bottom: 50px;
+    display: flex;
+    height:max-content;
+    transition: margin-right 4s ease-in-out 1s;
+    
+
+}
+.sidebar{
+    display:flex;
+    background: linear-gradient(to top, #003366, #0066CC);
+    writing-mode: sideways-lr;
+    width: 25px;
+    padding: 5px;
+    color: var(--win2k-cmd-text);
+    
+    
+}
+.menu-list{
+    padding-right: 10px;
+    padding-top:50px;
+    width:max-content;
+    display:flex;
+    flex-direction: column-reverse;
+}
+.win2k-menu{
+    background-color: var(--win2k-button-face);
+}
+.menu-list .link {
+    background: var(--win2k-button-face);
+    padding: 5px 10px;
+    margin-right: 5px;
+    cursor: pointer;
+    min-width: 100px;
+    text-align: left;
+}
+.menu-list .link:hover{
+    background: var(--win2k-button-shadow);
+}
+.start-hidden{
+    opacity: 0;
+    max-height: 0;
+    overflow: hidden;
+    transition: opacity 0.3s ease, max-height 0.3s ease;
+}
+.start-visible{
+    opacity: 1;
+    transition: opacity 0.3s ease, max-height 0.3s ease;
+    max-height: 500px;
+}

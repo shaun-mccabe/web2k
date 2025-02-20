@@ -1,0 +1,16 @@
+.console-window{
+    display: flex;
+    flex-direction: column;
+    width:70%;
+    height:300px;
+    
+}
+
+.command-window{
+    background-color: var(--win2k-cmd-bg);
+    height:100%;
+    text-align: left;
+    font-family: consolas;
+    color: var(--win2k-cmd-text);
+    padding:2px;
+}
