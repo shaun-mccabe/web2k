@@ -10,6 +10,7 @@ body{
 /* Backgrounds */
 
 .wrapper{
+    z-index:0;
     padding-top: 15px;;
     display: flex; 
     flex-direction: column;

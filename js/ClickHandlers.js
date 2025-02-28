@@ -18,6 +18,7 @@ function startClickHandler() {
     startMenu.classList.toggle('start-hidden')
     startMenu.classList.toggle('start-visible')
     if (startMenu.classList.contains('start-visible')) {
+        startMenu.style.zIndex = "15";
         const windowManager = document.getElementById('windowManager')
         windowManager.addEventListener('click', bodyClick);
         

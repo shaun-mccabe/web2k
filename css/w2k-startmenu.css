@@ -1,7 +1,7 @@
 .start-menu{
     left:0px;
     position: absolute;
-    bottom: 50px;
+    bottom: 36px;
     display: flex;
     height:max-content;
     transition: margin-right 4s ease-in-out 1s;
@@ -49,4 +49,5 @@
     opacity: 1;
     transition: opacity 0.3s ease, max-height 0.3s ease;
     max-height: 500px;
+    
 }
