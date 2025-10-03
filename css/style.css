@@ -1,6 +1,6 @@
-@import url(colors.css);
-@import url(logos-images.css);
-@import url(w2k.css);
+@import url(../css/w2k/colors.css);
+@import url(../css/w2k/logos-images.css);
+@import url(../css/w2k/w2k.css);
 
 body{
     margin: 0;

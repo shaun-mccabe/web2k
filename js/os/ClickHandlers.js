@@ -1,16 +1,20 @@
 
-$('#myComputer').on('click', myComputerClick_Handler)
+$('#myComputer').on('click', myComputer_ClickHandler)
+$('#cmd').on('click', cmdClick_Handler)
 $('#start').on('click', startClickHandler)
-$('#main-start-menu').on("change", () => {
-    console.log("changed")
-})
-// $('#main-start-menu').on("mouseleave", startMouseOutHandler)
+$('#myDocuments').on('click', myDocuments_ClickHandler)
 
 
 
-function myComputerClick_Handler() {
-    console.log("Clicked")
+function myComputer_ClickHandler() {
     const myComputerWindow = new Windows("MyComputer","My Computer",300,400,100,50)
+}
+function myDocuments_ClickHandler(){
+    const myDocumentsWindow = new Windows("MyDocuments", "My Documents", 300, 500, 100,50)
+}
+function cmdClick_Handler() {
+    const terminal = new Terminal()
+    const cmdwindow = new Windows("Terminal","Terminal",undefined,undefined,undefined,undefined,terminal)
 }
 
 function startClickHandler() {

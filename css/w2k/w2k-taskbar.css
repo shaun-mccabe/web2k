@@ -57,9 +57,22 @@
 .win2k-clock {
     margin-left: auto;
     background: var(--win2k-button-face);
-    padding: 5px 10px;
+    padding: 5px 10px 5px 10px;
     border: 1px inset var(--win2k-button-shadow);
     font-weight: bold;
-    min-width: 60px;
-    text-align: center;
+    min-width: 100px;
+    text-align: right;
 }
+.min-window-container{
+    width: 100%;
+    display:flex;
+
+}
+.minimized-window{
+    padding: 5px 10px 5px 10px;
+    border: 1px inset var(--win2k-button-shadow);
+    font-weight: bold;
+    min-width: 150px;
+    margin:3px
+}
+

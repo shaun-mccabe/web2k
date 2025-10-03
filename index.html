@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>ConsoleApplication1</title>
-    <script src="./js/clock.js"></script>
+    <script src="./js/os/clock.js"></script>
     <link rel="stylesheet" href="./css/style.css">
    
 
@@ -42,25 +42,20 @@
         </div>
             
         </div>
-        <div class="win2k-taskbar-button" id="myComputer"><img src="/img/mydocuments.svg"></div>
-        <div class="win2k-taskbar-button"><img src="/img/cmd.svg"></div>
+        <div class="win2k-taskbar-button" id="myComputer"><img src="/img/mycomputer.svg"></div>
+        <div class="win2k-taskbar-button" id="myDocuments"><img src="/img/mydocuments.svg"></div>
+        <div class="win2k-taskbar-button" id="cmd"><img src="/img/cmd.svg"></div>
         <div class="win2k-taskbar-button"><img src="/img/networkconnections.svg"></div>
+        <div class="min-window-container" id="min-window-container"></div>
         <div class="win2k-clock" id="taskbar-clock">00:00</div>
     </div>
-    <!-- <div class="w2k-bg-desktop" style="height: 100vh;">
-        <div class="w2k-border w2k-bg-window" style="width: 400px; margin: 50px auto; padding: 20px;">
-            <div class="w2k-titlebar">Windows 2000 Window</div>
-            <p class="w2k-text">This is a sample window with Windows 2000 styles.</p>
-            <input type="text" class="w2k-input" placeholder="Enter text...">
-            <button class="w2k-button">OK</button>
-            <button class="w2k-button">Cancel</button>
-        </div>
-    </div> -->
+
     
 <section class='scripts'>
     <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
-    <script src="./js/class-windows.js"></script>
-    <script src="./js/ClickHandlers.js"></script>
+    <script src="./js/os/class-terminal.js"></script>
+    <script src="./js/os/class-windows.js"></script>
+    <script src="./js/os/ClickHandlers.js"></script>
     <script src="./js/preloader.js"></script>
 </section>
 </body>

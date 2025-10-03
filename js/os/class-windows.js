@@ -3,7 +3,7 @@ class Windows {
      * This class will be responsible for building and maintaining windows for the application;
      * 
      */
-    constructor(windowName, windowTitle, windowHeight, windowWidth, xLocation, ylocation, contents = {}) {
+    constructor(windowName, windowTitle, windowHeight = 300, windowWidth= 700, xLocation = 100, ylocation = 50, contents = {} ) {
         this.windowName = windowName;
         this.windowTitle = windowTitle;
         this.windowHeight = windowHeight;
@@ -15,6 +15,7 @@ class Windows {
         this.isDragging = false
         this.offsetX = 0;
         this.offsetY = 0;
+        this.minimizedWindow = null
 
         
 
@@ -37,8 +38,6 @@ class Windows {
         newWindow.style.top = `${this.ylocation}px`
 
         this.draggableWindow = newWindow;
-        console.log(`This Draggable window: ${this.draggableWindow.offsetLeft}`)
-
         let titleBar = document.createElement('div');
         titleBar.className = "w2k-titlebar";
         titleBar.id = `title-${this.windowName}`
@@ -135,6 +134,32 @@ class Windows {
 
     minimizeWindow() {
         this.draggableWindow.style.display = "none";
+        this.createMinimizedWindow();
+    }
+
+    createMinimizedWindow() {
+        let newWindowMin = document.createElement('div');
+        newWindowMin.className = `${this.windowName}-minized win2k-taskbar-button minimized-window`;
+        newWindowMin.id = $`{this.windowName}_min`;
+        newWindowMin.style.width = `100px`;
+        newWindowMin.style.height = `100%`;
+
+
+         let title = document.createElement('div');
+        title.className = "title-minimized";
+        title.innerText = this.windowTitle;
+
+        this.minimizedWindow =newWindowMin
+        newWindowMin.appendChild(title)
+        document.querySelector('#windowManager').appendChild(newWindowMin)
+        document.querySelector('#min-window-container').appendChild(newWindowMin)
+        newWindowMin.addEventListener("click", () => this.minimizeWindowDispose());
+       
+    }
+    minimizeWindowDispose() {
+        this.minimizedWindow.remove()
+        this.draggableWindow.style.display = "";
+        
     }
 }
 
